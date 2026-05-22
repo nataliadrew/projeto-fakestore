@@ -1,0 +1,56 @@
+ion-content {
+  --background: url('../../assets/fundo.jpg') no-repeat center center / cover;
+}
+
+ion-toolbar {
+  --background: #7b2cbf;
+  --color: white;
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 18px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+ion-img {
+  height: 180px;
+  object-fit: contain;
+  padding: 15px;
+  background: white;
+}
+
+ion-card-title {
+  color: #7b2cbf;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+ion-card-subtitle {
+  color: #555;
+}
+
+p {
+  color: black;
+  font-size: 14px;
+  text-align: center;
+}
+
+h2 {
+  color: #7b2cbf;
+  font-weight: bold;
+}
+
+.rodape-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  color: black;
+}
+
+ion-icon {
+  font-size: 28px;
+  color: #7b2cbf;
+}

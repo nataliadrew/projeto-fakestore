@@ -1,17 +1,67 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="tertiary">
+    <ion-title>Joias de Prata🌙</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+  <ion-card>
+
+    <ion-img [src]="produtos[indice].imagem"></ion-img>
+
+    <ion-card-header>
+
+      <ion-card-title>
+        {{ produtos[indice].nome }}
+      </ion-card-title>
+
+      <ion-card-subtitle>
+        {{ produtos[indice].categoria }}
+      </ion-card-subtitle>
+
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p>
+        {{ produtos[indice].descricao }}
+      </p>
+
+      <h2>
+        R$ {{ produtos[indice].preco }}
+      </h2>
+
+      <p class="id-produto">
+        id: {{ indice + 1 }}
+      </p>
+
+      <div class="botoes">
+
+        <ion-button
+          color="tertiary"
+          shape="round"
+          (click)="anterior()"
+          [disabled]="indice === 0">
+
+          ◀
+
+        </ion-button>
+
+        <ion-button
+          color="tertiary"
+          shape="round"
+          (click)="proximo()"
+          [disabled]="indice === produtos.length - 1">
+
+          ▶
+
+        </ion-button>
+
+      </div>
+
+    </ion-card-content>
+
+  </ion-card>
+
 </ion-content>

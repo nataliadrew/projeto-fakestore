@@ -1,1 +1,25 @@
+ion-tab-bar {
+  --background: #7b2cbf !important;
+  --color: white !important;
+  --color-selected: white !important;
+}
 
+ion-tab-button {
+  --color: white !important;
+  --color-selected: white !important;
+}
+ion-tab-bar {
+  --background: #7b2cbf !important;
+  background: #7b2cbf !important;
+  --border: 0;
+}
+
+ion-tab-button {
+  --color: white !important;
+  --color-selected: white !important;
+}
+
+ion-tab-button ion-icon,
+ion-tab-button ion-label {
+  color: white !important;
+}
