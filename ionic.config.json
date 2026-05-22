@@ -1,0 +1,7 @@
+{
+  "name": "projeto-fakestore",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
